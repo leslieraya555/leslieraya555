@@ -1,104 +1,62 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:222b21,100:53694b&height=220&section=header&text=Leslie%20Raya&fontSize=55&fontColor=F4F3E9&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=60&descSize=17" width="100%" alt="Leslie Raya - Cybersecurity, AI and Software Engineering" />
+<img src="./pixel-studio.svg" width="100%" alt="Leslie Raya's retro coding studio" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=829A73&center=true&vCenter=true&width=520&lines=Building+secure+and+intelligent+systems;Driven+by+curiosity+and+continuous+learning;Open+to+early-career+opportunities" alt="Building secure and intelligent systems" />
+### Leslie Raya · Cybersecurity / AI / Software Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-53694B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leslie-raya/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-53694B?style=for-the-badge&logo=githubpages&logoColor=white)](https://leslieraya555.github.io/leslie-raya-portfolio/)
+**Building secure software and intelligent systems.**
 
-San Francisco Bay Area, California
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-53694B?style=for-the-badge&logo=githubpages&logoColor=white)](https://leslieraya555.github.io/leslie-raya-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-53694B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leslie-raya/)
+
+San Francisco Bay Area, California · Open to early-career opportunities
 
 </div>
 
----
+## `01 / About me`
 
-## About Me
+I'm Leslie Raya, an early-career computer science professional with an academic background from San Francisco State University. As a woman in technology, I enjoy solving complex problems and learning how to build secure, intelligent and reliable systems.
 
-I'm Leslie Raya, an early-career computer science professional with an academic background from San Francisco State University and a passion for cybersecurity, artificial intelligence, and software engineering.
+My projects explore security monitoring, machine learning, Linux systems, full-stack development and software testing.
 
-As a woman in technology, I believe computer science is a field where learning never ends. I enjoy solving complex problems, exploring new technologies, and transforming technical concepts into practical solutions.
+## `02 / Selected projects`
 
-My projects explore security monitoring, machine learning, operating systems, full-stack development, and software testing.
+| Project | What it explores |
+| :--- | :--- |
+| [**FileSentinel AI**](https://github.com/leslieraya555/FileSentinel-AI) | AI-powered file-system security monitoring and anomaly detection. |
+| [**MemoryMedic AI 2.0**](https://github.com/leslieraya555/MemoryMedic) | Linux process-memory monitoring, ML, C++, Python, FastAPI and React. |
+| [**File System Implementation**](https://github.com/leslieraya555/csc415-group-project) | Collaborative file system development in C and buffered I/O. |
+| [**Device Driver**](https://github.com/lraya7/assignment6-device-driver) | Academic low-level systems programming project. |
+| [**Professional Portfolio**](https://leslieraya555.github.io/leslie-raya-portfolio/) | Personal website showcasing my technical work and education. |
 
-**Open to early-career opportunities in cybersecurity, AI/ML, and software engineering.**
+## `03 / Technical toolkit`
 
-## Featured Projects
-
-| Project | Description | Technical Focus |
-| :--- | :--- | :--- |
-| [FileSentinel AI](https://github.com/leslieraya555/FileSentinel-AI) | AI-powered file-system security monitoring and anomaly detection. | Cybersecurity, Python, ML |
-| [MemoryMedic AI 2.0](https://github.com/leslieraya555/MemoryMedic) | Intelligent Linux process-memory monitoring and anomaly detection. | C++, Python, FastAPI, React |
-| [File System Implementation](https://github.com/leslieraya555/csc415-group-project) | Collaborative file system implementation and low-level programming. | C, Operating Systems |
-| [Device Driver](https://github.com/lraya7/assignment6-device-driver) | Academic project exploring device drivers and systems programming. | Operating Systems |
-| [Professional Portfolio](https://leslieraya555.github.io/leslie-raya-portfolio/) | Personal website showcasing my projects, education, and professional development. | HTML, CSS, JavaScript |
-
----
-
-## Technical Toolkit
-
-### Programming Languages
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css" alt="Python, C++, C, Java, JavaScript, HTML, CSS" />
 
-### Frameworks and Technologies
+**Frameworks and tools**
 
-<img src="https://skillicons.dev/icons?i=react,fastapi,sklearn" alt="React, FastAPI, scikit-learn" />
+<img src="https://skillicons.dev/icons?i=react,fastapi,sklearn,linux,git,githubactions,cmake" alt="React, FastAPI, scikit-learn, Linux, Git, GitHub Actions, CMake" />
 
-### Systems and Developer Tools
+## `04 / Currently exploring`
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,githubactions,cmake,vscode" alt="Linux, Git, GitHub, GitHub Actions, CMake, VS Code" />
+- Security operations, threat detection and incident response
+- Applied machine learning and security automation
+- Cloud security and secure software development
 
----
+## `05 / Education and contact`
 
-## Areas of Interest
+**San Francisco State University** · Computer Science
 
-- Cybersecurity and Security Operations
-- Artificial Intelligence and Machine Learning
-- Software Engineering
-- Cloud Security
-- Threat Detection and Security Automation
-- Operating Systems and Systems Engineering
+I'm open to early-career roles in cybersecurity, AI/ML and software engineering.
 
-## Currently Learning
-
-- Security Operations and Incident Response
-- Cloud Security and Identity Management
-- Applied Machine Learning
-- Secure Software Development
-- Security Automation
-
-## Education
-
-**San Francisco State University**
-
-Computer Science
-
-## Professional Values
-
-- Continuous learning and intellectual curiosity
-- Analytical thinking and problem-solving
-- Security-minded software development
-- Collaboration and adaptability
-- Building technology with purpose
-
----
-
-## Let's Connect
-
-I'm interested in connecting with technology professionals, collaborating on meaningful projects, and exploring opportunities where I can contribute, learn, and grow.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-53694B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leslie-raya/)
-
-[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-53694B?style=for-the-badge&logo=githubpages&logoColor=white)](https://leslieraya555.github.io/leslie-raya-portfolio/)
+[Connect on LinkedIn](https://www.linkedin.com/in/leslie-raya/) · [Explore my portfolio](https://leslieraya555.github.io/leslie-raya-portfolio/)
 
 ---
 
 <div align="center">
 
-*Curiosity. Continuous learning. Purposeful engineering.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:222b21,100:53694b&height=100&section=footer" width="100%" alt="" />
+`> curiosity. continuous learning. purposeful engineering.`
 
 </div>
